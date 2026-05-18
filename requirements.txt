@@ -19,7 +19,7 @@ pydantic_core==2.46.4
 python-multipart==0.0.29
 setuptools==81.0.0
 starlette==1.0.0
-sympy==1.13.1
+sympy>=1.13.3
 torch --index-url https://download.pytorch.org/whl/cpu
 torchvision --index-url https://download.pytorch.org/whl/cpu
 typing-inspection==0.4.2
